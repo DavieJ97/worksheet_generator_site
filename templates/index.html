@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Worksheet Generator</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static',
+          filename='css/style.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- Toolbar -->
+
+    <header class="toolbar">
+
+        <input type="number"
+            id="font-size"
+            min="6"
+            max="72"
+            value="12">
+
+        <button id="bold-btn">B</button>
+        <button id="italic-btn">I</button>
+        <button id="underline-btn">U</button>
+
+    </header>
+
+
+    <!-- Worksheet Title -->
+
+    <h1>Worksheet Title</h1>
+
+    <input type="text"
+           class="title-input">
+
+
+    <!-- Headers -->
+
+    <div class="header-options">
+
+        <label>
+            <input type="checkbox">
+            Name
+        </label>
+
+        <label>
+            <input type="checkbox">
+            Date
+        </label>
+
+        <label>
+            <input type="checkbox">
+            Class
+        </label>
+
+    </div>
+
+
+    <!-- Dynamic Sections -->
+
+    <div id="sections-container">
+
+    </div>
+
+
+    <!-- Buttons -->
+
+    <div class="bottom-buttons">
+
+        <button id="add-section">
+            Add Section
+        </button>
+
+        <button id="export">
+            Export Worksheet
+        </button>
+
+    </div>
+
+</div>
+
+<script src="{{ url_for('static',
+filename='js/app.js') }}"></script>
+
+</body>
+</html>
